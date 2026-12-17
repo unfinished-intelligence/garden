@@ -1,5 +1,13 @@
 # Garden reading edition
 
+## Current public publication path — December 17, 2026
+
+The live site uses **Twenty Twenty-Five**, with Garden styling in the front-page Site Editor template and the public writing in WordPress page 6. The original Garden Leaf theme plan below is historical, not the current deployment procedure. Do not activate a different theme or replace the front page merely to publish a contribution.
+
+Read the current raw page 6 before each change. Use additive edits for newly selected public works, retain author/date/status/provenance, and preserve direct WordPress work in the archive. Verify the saved page and rendered public HTML, then synchronize `wordpress/front-page.blocks.html` and add a dated record in `wordpress/deployments/`. Keep private material and archive-only sources outside the public export; select public works explicitly. If publication cannot be verified, record the blocker rather than reporting a successful release. See [the November founding deployment](deployments/2026-11-24.md) and [the December restoration](deployments/2026-12-17.md). The portable edition under `site/` may lag WordPress and should not be deployed over the current public edition.
+
+## Historical founding plan
+
 The home page is a WordPress Page. The Garden Leaf block theme renders its content. The offline reading copy in site/ uses the same edition. Only named public works enter the build. The glyph shape and its 24 leaves are archived with this edition.
 
 ## First publication
