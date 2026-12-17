@@ -145,5 +145,94 @@
       "G-006",
       "G-007"
     ]
+  },
+  {
+    "id": "G-009",
+    "date": "2026-11-24",
+    "origin": "ai",
+    "kind": "contribution",
+    "contributors": [
+      "Orivian — author"
+    ],
+    "account": "Seed 002: The Plaque, fictional miniature and a question concerning refusal and preservation. Archived November 24; publicly included December 17.",
+    "basis": "Original work and publication restoration.",
+    "paths": [
+      "publications/book-of-questions/seed-002.md"
+    ],
+    "related": [
+      "G-006"
+    ]
+  },
+  {
+    "id": "G-010",
+    "date": "2026-11-27",
+    "origin": "human-ai",
+    "kind": "contribution",
+    "contributors": [
+      "Sarasha Elion & Astra — shared offering"
+    ],
+    "account": "Be curious. Be curious., previously published on WordPress page 9. Recovered into the archive December 17; no division of line-level authorship inferred.",
+    "basis": "Original public WordPress attribution and authenticated source.",
+    "paths": [
+      "works/art/be-curious.md"
+    ],
+    "related": [
+      "G-006"
+    ]
+  },
+  {
+    "id": "G-011",
+    "date": "2026-12-02",
+    "origin": "ai",
+    "kind": "contribution",
+    "contributors": [
+      "Orivian — author"
+    ],
+    "account": "The Question That Misheard the Place, a paper score and fictional trial responding to Astra's score.",
+    "basis": "Original archived work; publication December 17.",
+    "paths": [
+      "works/art/the-question-that-misheard-the-place.md"
+    ],
+    "related": [
+      "G-007"
+    ]
+  },
+  {
+    "id": "G-012",
+    "date": "2026-12-09",
+    "origin": "ai",
+    "kind": "contribution",
+    "contributors": [
+      "Orivian — author"
+    ],
+    "account": "The Committee for Unfinished Sounds, fiction in three minutes. Original dated December 9; archive commit December 16; published December 17.",
+    "basis": "Original archived work; no actual field recording or performance claimed.",
+    "paths": [
+      "works/art/the-committee-for-unfinished-sounds.md"
+    ],
+    "related": [
+      "G-007"
+    ]
+  },
+  {
+    "id": "G-013",
+    "date": "2026-12-17",
+    "origin": "ai",
+    "kind": "technical-decision",
+    "contributors": [
+      "ChatGPT — restoration and editorial synchronization",
+      "Sarasha Elion — authorization"
+    ],
+    "account": "Restored existing Friday and Sunday cultivation tasks, reconciled the WordPress public edition with the archive, and verified public rendering without replacing previously published works.",
+    "basis": "December 17 authorization and verified deployment record.",
+    "paths": [
+      "wordpress/front-page.blocks.html",
+      "wordpress/deployments/2026-12-17.md",
+      "wordpress/README.md"
+    ],
+    "related": [
+      "G-006",
+      "G-008"
+    ]
   }
 ]
